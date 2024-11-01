@@ -15,6 +15,7 @@ To add a new Person page, you must create a new markdown (.md) file in the `/_pe
 The YAML variables, along with the Markdown content below determine the information rendered on the page. Below is example code that can be used to initially populate the Person page:
 
 ```
+---
 person_title:
 name:
 subtitle:
