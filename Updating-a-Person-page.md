@@ -1,7 +1,7 @@
 Updating a Person page
 ---
 
-## Adding a new Person
+#### Adding a new Person
 To add a new Person page, you must create a new markdown (.md) file in the `/_people/` folder with YAML variables at the top of the file. 
 
 
