@@ -1,4 +1,4 @@
-# Branch Structure
+## Branch Structure
 There are 3 important branches in this repository, each with a role in the deployment process: 
 * `staging`
 * `main`
@@ -28,10 +28,10 @@ The **contributor** makes changes to the `staging` that they want to test on the
 The **GitHub Action Workflow** builds the code in this branch and places it in the `/staging` folder of the website. Then, it re-deploys the GitHub Pages site.
 
 
-# Typical development processes
+## Typical development processes
 The following are processes in which changes can be made to the website, depending on whether the contributor wants to make a separate branch and/or test their changes in `staging` first. The safest and preferred way is the [Low risk](#low-risk-changes-to-feature-branch-and-staging) method, though it is the most involved and time consuming. For many small, predictable changes, the [Medium risk](#medium-risk-changes-to-staging) method suffices, as it still has a layer of testing before the changes are visible by the public. Lastly, the [High risk](#high-risk-changes-to-main) method should be avoided unless there is a need to instantly make changes without testing.
 
-## Low risk (changes to feature branch and staging)
+### Low risk (changes to feature branch and staging)
 1. Create a new branch (e.g. `my-feature-branch`) off of the `main` branch
 2. Make changes in `my-feature-branch`
 3. Create a PR from `my-feature-branch` to `staging`
@@ -39,10 +39,10 @@ The following are processes in which changes can be made to the website, dependi
 5. If everything looks good, create a PR from `staging` into `main`
 6. Merge the PR into `main` (Note: when the triggered GitHub Actions Workflow completes, these changes will be visible on the live site)
 
-## Medium risk (changes to staging)
+### Medium risk (changes to staging)
 1. Make changes in `staging` (Note: when the triggered GitHub Actions Workflow completes, these changes will be visible under the `/staging` route of the live site)
 2. If everything looks good, create a PR from `staging` into `main`
 3. Merge the PR into `main` (Note: when the triggered GitHub Actions Workflow completes, these changes will be visible on the live site)
 
-## High risk (changes to main)
+### High risk (changes to main)
 1. Make changes in `main` (Note: when the triggered GitHub Actions Workflow completes, these changes will be visible on the live site)
