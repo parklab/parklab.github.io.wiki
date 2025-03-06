@@ -1,5 +1,3 @@
-Updating a Person page
----
 Below are details on how to update an **existing** Person page. If you are adding a person, see the documentation on [Creating a Person page]().
 
 ##### Step 1: Creating a branch
