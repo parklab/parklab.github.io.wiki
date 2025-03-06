@@ -3,8 +3,17 @@ A new page can be built by modifying the code base either locally or inside of G
 
 
 ## Person page
-To add a new Person page, you must create a new markdown (.md) file in the `/_people/` folder with YAML variables at the top of the file. 
+To add a new Person page, begin by creating a new Markdown (.md) file in the `/_people` folder.
+> Note: this is different from the `/people` (without underscore) folder. The `/_people` folder should contain several other Markdown (.md) files
 
+Name this file using the following format:
+`<first name>-<optional middle initial>-<last name>.md`
+
+For example, if your name is Luca T. Patel, name the file one of the following lowercase, hyphenated file names:
+* `luca-t-patel.md`
+* `luca-patel.md`
+
+> Note: Including your middle initial is not necessary, but recommended if applicable in the case of multiple files with the same name.
 
 ```
 ---
