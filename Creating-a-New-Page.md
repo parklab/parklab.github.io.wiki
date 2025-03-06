@@ -2,7 +2,7 @@ A new page can be built by modifying the code base either locally or inside of G
 
 
 
-## Person page
+# Person page
 To add a new Person page, begin by creating a new Markdown (.md) file in the `/_people` folder.
 > Note: this is different from the `/people` (without underscore) folder. The `/_people` folder should contain several other Markdown (.md) files
 
