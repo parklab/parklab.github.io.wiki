@@ -2,7 +2,7 @@ A new page can be built by modifying the code base either locally or inside of G
 
 
 
-## Adding a new Person
+## Person page
 To add a new Person page, you must create a new markdown (.md) file in the `/_people/` folder with YAML variables at the top of the file. 
 
 
