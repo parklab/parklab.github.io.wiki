@@ -1,4 +1,4 @@
-# Park Lab Website Wiki
+# Introduction
 
 This Wiki contains Documentation on updating the Park Lab website, as well as information about its infrastructure.
 
