@@ -31,7 +31,7 @@ name:
 subtitle:
 professional_title:
 layout: person
-academic:
+status:
 image:
 hide_footer:
 position_category:
