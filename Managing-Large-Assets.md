@@ -30,10 +30,14 @@ The content of the release will become editable. Scroll down to the **Assets** s
 
 
 **Step 3: Linking to the new attachments**
-Finally, once you have uploaded the necessary file(s), click the **Update release** button. The page should no longer be editable. Scroll down to the **Assets** section, and the new file(s) should appear in the list. The file name shown can be copied to form the link:
+Finally, once you have uploaded the necessary file(s), click the **Update release** button. The page should no longer be editable. Scroll down to the **Assets** section, and the new file(s) should appear in the list. Right click on the link and click **Copy Link Address**. Now the link is copied to your clipboard!
+
+Alternatively, you can use the file name to create the link:
+
+The file name shown can be copied to form the link:
 `https://github.com/parklab/parklab.github.io/releases/download/large-assets/<file name>`
 
-For example, for a file named `s41586-025-09733-1.pdf`, the link to download it would be:
+For example, for a file named `s41588-025-02408-7.pdf`, the link to download it would be:
 `https://github.com/parklab/parklab.github.io/releases/download/large-assets/s41586-025-09733-1.pdf`
 
 This can be used as any other download link in the website.
